@@ -42,7 +42,7 @@ export default function MenuPage() {
             {item.isAvailable ? (
               <p className="text-green-700">Available</p>
             ) : (
-              <p className="text-red-600">Not Available</p>
+              <p className="text-red-600">Sold Out</p>
             )}
           </li>
         ))}
