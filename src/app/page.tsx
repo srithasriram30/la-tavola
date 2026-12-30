@@ -23,7 +23,7 @@ const menuItems: MenuItem[] = [
 
 const formatPrice = (priceCents: number) => {
   const priceDollars = priceCents / 100;
-  return new Intl.NumberFormat("en-US", {
+  return new Intl.NumberFormat("en-SG", {
     style: "currency",
     currency: "SGD",
   }).format(priceDollars);
@@ -40,7 +40,7 @@ export default function MenuPage() {
             <h2 className="font-semibold">{item.name}</h2>
             <p>{formatPrice(item.priceCents)}</p>
             {item.isAvailable ? (
-              <p className="text-green-600">Available</p>
+              <p className="text-green-700">Available</p>
             ) : (
               <p className="text-red-600">Not Available</p>
             )}
